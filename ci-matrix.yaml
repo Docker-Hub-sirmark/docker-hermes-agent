@@ -1,16 +1,16 @@
 #MATRIX
-- name: hermes-agent-v1.1.0
+- name: hermes-agent-v1.1.1
   repo_owner: NousResearch
   repo_name: hermes-agent
-  version: v1.1.0
+  version: v1.1.1
   context: ./hermes-agent
   platforms: linux/amd64,linux/arm64
   docker-repo: sirmark/hermes-agent
   tags: |
     latest
-    1.1.0
-    1.1.0-trixie
-    1.1.0-trixie13.4
+    1.1.1
+    1.1.1-trixie
+    1.1.1-trixie13.4
     trixie13.4
     trixie
 #MATRIX
